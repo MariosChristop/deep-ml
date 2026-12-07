@@ -1,8 +1,6 @@
-import numpy as np
+import torch
 
-def triu_ones(n: int) -> np.ndarray:
-    """n x n upper-triangular matrix of ones (including diagonal)."""
+def triu_ones(n: int) -> torch.Tensor:
+    """Upper-triangular ones matrix via comparisons (no torch.triu)."""
     # Your code here
-    i = np.expand_dims(np.arange(n),1)
-    j = np.arange(n)
-    return np.less_equal(i,j).astype(int)
+    return torch.less_equal(torch.arange(n).unsqueeze(1), torch.arange(n)).to(dtype=torch.float64)
