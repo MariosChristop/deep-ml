@@ -1,8 +1,9 @@
-import numpy as np
+import torch
 
-def cumsum(a: np.ndarray) -> np.ndarray:
-    """Inclusive cumulative sum of 1-D array a without np.cumsum."""
+def cumsum(a: torch.Tensor) -> torch.Tensor:
+    """Prefix sums via lower-triangular matmul (no torch.cumsum)."""
     # Your code here
-    n=a.shape[0]
-    M_l_tr = np.greater_equal(np.expand_dims(np.arange(n),1), np.arange(n)).astype(float)
-    return M_l_tr@a
+    a.to(dtype=torch.float32)
+    n = a.shape[0]
+    M_l_tr = torch.greater_equal(torch.arange(n).unsqueeze(1), torch.arange(n)).to(dtype=torch.float32)
+    return torch.matmul(M_l_tr,a)
