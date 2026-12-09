@@ -1,9 +1,8 @@
-import numpy as np
+import torch
 
-def vstack(a: np.ndarray, b: np.ndarray) -> np.ndarray:
-    """Stack 1-D arrays a and b as rows of a (2, n) matrix."""
+def vstack(a: torch.Tensor, b: torch.Tensor) -> torch.Tensor:
+    """Stack two equal-length vectors as rows without torch.stack/vstack."""
     # Your code here
-    res = np.zeros((2, a.shape[0]))
-    res[0,:] = a
-    res[1,:] = b
-    return res
+    A = torch.full((2, a.shape[0]), False)
+    A[0,:] = True
+    return A*a +(~A)*b

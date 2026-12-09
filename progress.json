@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T10:59:17.631Z",
+  "generated_at": "2026-12-09T11:06:06.466Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -140,9 +140,9 @@
       "url": "https://www.deep-ml.com/problems/1276",
       "path": "problems/1276-tensor-puzzle-stack-two-vectors-as-rows",
       "first_solved_at": "2026-12-09T10:59:16.080Z",
-      "last_pushed_at": "2026-12-09T10:59:16.080Z",
+      "last_pushed_at": "2026-12-09T11:06:05.410Z",
       "language": "python",
-      "lines": 10
+      "lines": 9
     }
   }
 }
