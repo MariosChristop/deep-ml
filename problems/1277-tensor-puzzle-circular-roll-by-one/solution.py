@@ -1,6 +1,6 @@
-import numpy as np
+import torch
 
-def roll(a: np.ndarray) -> np.ndarray:
-    """Circular left shift by one."""
+def roll(a: torch.Tensor) -> torch.Tensor:
+    """Circular left-shift by one via index arithmetic (no torch.roll)."""
     # Your code here
-    return  np.array([a[(i+1)%a.shape[0]] for i in range(a.shape[0])])
+    return torch.tensor([a[(i+1)%a.shape[0]] for i in range(a.shape[0])])
