@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:10:39.955Z",
+  "generated_at": "2026-12-15T10:22:35.630Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -182,6 +182,19 @@
       "last_pushed_at": "2026-12-15T10:10:37.626Z",
       "language": "python",
       "lines": 9
+    },
+    "problem:1280": {
+      "kind": "problem",
+      "id": "1280",
+      "title": "Tensor Puzzle: Pad or Truncate a Vector to Length j",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1280",
+      "path": "problems/1280-tensor-puzzle-pad-or-truncate-a-vector-to-length-j",
+      "first_solved_at": "2026-12-15T10:22:34.946Z",
+      "last_pushed_at": "2026-12-15T10:22:34.946Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
