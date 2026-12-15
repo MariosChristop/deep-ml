@@ -1,8 +1,8 @@
-import numpy as np
+import torch
 
-def compress(g: np.ndarray, v: np.ndarray) -> np.ndarray:
-    """Pack v[g] into the front of a zero vector of length len(v)."""
+def compress(g: torch.Tensor, v: torch.Tensor) -> torch.Tensor:
+    """Keep values where g is True, packed left; pad right with zeros."""
     # Your code here
-    arr = np.array([v[i] if g[i] else 0 for i in range(v.shape[0])])
-    order = np.argsort(arr == 0, kind="stable")
-    return arr[order]
+    arr = torch.tensor([v[i] if g[i] else 0 for i in range(v.shape[0])])
+    ind = torch.argsort(arr==0,stable=True)
+    return arr[ind]
