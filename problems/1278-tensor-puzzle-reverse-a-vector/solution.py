@@ -1,6 +1,6 @@
-import numpy as np
+import torch
 
-def flip(a: np.ndarray) -> np.ndarray:
-    """Reverse 1-D array a without slicing a[::-1]."""
+def flip(a: torch.Tensor) -> torch.Tensor:
+    """Reverse a vector via index arithmetic (no torch.flip)."""
     # Your code here
-    return a[a.shape[0]-1-np.arange(a.shape[0])]
+    return a[a.shape[0]-1-torch.arange(a.shape[0])]
