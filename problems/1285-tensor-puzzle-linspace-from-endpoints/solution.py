@@ -1,9 +1,10 @@
-import numpy as np
+import torch
 
-def linspace(start, stop, n: int) -> np.ndarray:
-    """n evenly spaced values from start to stop inclusive."""
+def linspace(start, stop, n: int) -> torch.Tensor:
+    """n evenly spaced values from start to stop inclusive (no torch.linspace)."""
     # Your code here
     if n==1:
-        return np.array(start)
+        return torch.tensor(start, dtype=torch.float64)
     else:
-        return start + np.arange(n)*((stop-start)/(n-1))
+        res = start + torch.arange(n)*((stop-start)/(n-1))
+        return  res.to(torch.float64)

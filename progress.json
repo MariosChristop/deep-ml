@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:59:44.229Z",
+  "generated_at": "2026-12-17T18:10:43.445Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -218,9 +218,9 @@
       "url": "https://www.deep-ml.com/problems/1285",
       "path": "problems/1285-tensor-puzzle-linspace-from-endpoints",
       "first_solved_at": "2026-12-17T17:59:43.181Z",
-      "last_pushed_at": "2026-12-17T17:59:43.181Z",
+      "last_pushed_at": "2026-12-17T18:10:42.492Z",
       "language": "python",
-      "lines": 9
+      "lines": 11
     }
   }
 }
