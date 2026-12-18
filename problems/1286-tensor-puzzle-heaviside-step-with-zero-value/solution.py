@@ -1,6 +1,6 @@
-import numpy as np
+import torch
 
-def heaviside(a: np.ndarray, b: np.ndarray) -> np.ndarray:
-    """Element-wise heaviside with zero-value b."""
+def heaviside(a: torch.Tensor, b: torch.Tensor) -> torch.Tensor:
+    """Heaviside step: 0 if a<0, b if a==0, 1 if a>0 (no torch.heaviside)."""
     # Your code here
-    return np.where(a<=0,0,1)+np.where(a!=0,0,b)
+    return torch.where(a<=0,0.,1.).to(torch.float64)+torch.where(a!=0,0.,b).to(torch.float64)
