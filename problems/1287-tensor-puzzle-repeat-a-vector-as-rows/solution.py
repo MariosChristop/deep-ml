@@ -1,6 +1,6 @@
-import numpy as np
+import torch
 
-def repeat_rows(a: np.ndarray, d: int) -> np.ndarray:
-    """Stack d copies of 1-D array a as rows."""
+def repeat_rows(a: torch.Tensor, d: int) -> torch.Tensor:
+    """Repeat vector a as d identical rows (no torch.repeat/tile)."""
     # Your code here
-    return np.concatenate([np.expand_dims(a,axis=0)]*d,axis=0)
+    return torch.cat([a.unsqueeze(0)]*d, 0)
