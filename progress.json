@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:16:51.802Z",
+  "generated_at": "2026-12-18T08:21:13.584Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -232,6 +232,19 @@
       "path": "problems/1286-tensor-puzzle-heaviside-step-with-zero-value",
       "first_solved_at": "2026-12-18T08:13:57.003Z",
       "last_pushed_at": "2026-12-18T08:16:50.925Z",
+      "language": "python",
+      "lines": 7
+    },
+    "problem:1287": {
+      "kind": "problem",
+      "id": "1287",
+      "title": "Tensor Puzzle: Repeat a Vector as Rows",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1287",
+      "path": "problems/1287-tensor-puzzle-repeat-a-vector-as-rows",
+      "first_solved_at": "2026-12-18T08:21:12.719Z",
+      "last_pushed_at": "2026-12-18T08:21:12.719Z",
       "language": "python",
       "lines": 7
     }
