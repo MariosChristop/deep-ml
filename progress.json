@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:10:43.445Z",
+  "generated_at": "2026-12-18T08:13:57.940Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -221,6 +221,19 @@
       "last_pushed_at": "2026-12-17T18:10:42.492Z",
       "language": "python",
       "lines": 11
+    },
+    "problem:1286": {
+      "kind": "problem",
+      "id": "1286",
+      "title": "Tensor Puzzle: Heaviside Step with Zero-Value",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1286",
+      "path": "problems/1286-tensor-puzzle-heaviside-step-with-zero-value",
+      "first_solved_at": "2026-12-18T08:13:57.003Z",
+      "last_pushed_at": "2026-12-18T08:13:57.003Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
