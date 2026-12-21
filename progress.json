@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:22:23.293Z",
+  "generated_at": "2026-12-21T08:20:42.534Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -247,6 +247,19 @@
       "last_pushed_at": "2026-12-18T08:22:22.579Z",
       "language": "python",
       "lines": 7
+    },
+    "problem:2877": {
+      "kind": "problem",
+      "id": "2877",
+      "title": "Einsum Drills: Batched Matmul, Attention Scores, Weighted Sums, Outer Products and Traces",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2877",
+      "path": "problems/2877-einsum-drills-batched-matmul-attention-scores-weighted-sums-outer-products-and-traces",
+      "first_solved_at": "2026-12-21T08:20:41.694Z",
+      "last_pushed_at": "2026-12-21T08:20:41.694Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
