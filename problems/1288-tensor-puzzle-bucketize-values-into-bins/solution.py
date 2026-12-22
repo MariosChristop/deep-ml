@@ -1,6 +1,6 @@
-import numpy as np
+import torch
 
-def bucketize(v: np.ndarray, boundaries: np.ndarray) -> np.ndarray:
-    """Return bucket indices for v given sorted boundaries."""
+def bucketize(v: torch.Tensor, boundaries: torch.Tensor) -> torch.Tensor:
+    """Bucket index = how many boundaries each value is >= (no torch.bucketize)."""
     # Your code here
-    return np.sum(np.greater_equal(np.expand_dims(v,1),boundaries),axis=1)
+    return torch.sum(torch.greater_equal(v.unsqueeze(1),boundaries),axis=1)
