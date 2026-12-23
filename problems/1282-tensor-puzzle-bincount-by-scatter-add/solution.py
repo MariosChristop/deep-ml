@@ -1,6 +1,6 @@
-import numpy as np
+import torch
 
-def bincount(a: np.ndarray, n_bins: int) -> np.ndarray:
-    """Count occurrences of 0..n_bins-1 in integer array a."""
+def bincount(a: torch.Tensor, n_bins: int) -> torch.Tensor:
+    """Count occurrences of each integer 0..n_bins-1 (no torch.bincount)."""
     # Your code here
-    return np.sum(np.expand_dims(np.arange(n_bins),1) == a,axis=1)
+    return  torch.sum(torch.arange(n_bins).unsqueeze(1) == a,axis=1)
