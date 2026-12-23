@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:12:51.873Z",
+  "generated_at": "2026-12-23T10:22:52.242Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -296,9 +296,9 @@
       "url": "https://www.deep-ml.com/problems/1283",
       "path": "problems/1283-tensor-puzzle-scatter-add-into-bins",
       "first_solved_at": "2026-12-23T10:12:50.887Z",
-      "last_pushed_at": "2026-12-23T10:12:50.887Z",
+      "last_pushed_at": "2026-12-23T10:22:51.298Z",
       "language": "python",
-      "lines": 7
+      "lines": 8
     }
   }
 }

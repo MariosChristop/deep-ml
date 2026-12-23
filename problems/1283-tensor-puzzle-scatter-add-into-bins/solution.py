@@ -1,7 +1,7 @@
-import numpy as np
+import torch
 
-def scatter_add(values: np.ndarray, indices: np.ndarray, n_bins: int) -> np.ndarray:
-    """Sum values into bins given by indices."""
+def scatter_add(values: torch.Tensor, indices: torch.Tensor, n_bins: int) -> torch.Tensor:
+    """Sum values into bins given by indices (no Tensor.scatter_add)."""
     # Your code here
-    t = indices == np.expand_dims(np.arange(n_bins),1)
-    return np.sum(t*values,axis=1)
+    t = indices == torch.arange(n_bins).unsqueeze(1)
+    return torch.sum(t*values,axis=1)
